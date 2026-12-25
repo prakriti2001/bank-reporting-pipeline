@@ -1,4 +1,7 @@
 # Bank Reporting Pipeline and Power BI Report
+## Power BI Dashboard
+
+![FDIC bank reporting dashboard](bank_reporting_dashboard.png)
 
 The two original CSV snapshots are included, along with the validated reporting table and the original audit files. The rebuild uses Python's standard library. It recreates your eligibility and outcome rules and does not retrain the forecasting models.
 
