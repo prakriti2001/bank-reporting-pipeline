@@ -1,0 +1,9 @@
+Eligible Reports = COUNTROWS('Bank Quarters')
+
+Distinct Banks = DISTINCTCOUNT('Bank Quarters'[bank_id])
+
+Reports Before Failure = SUM('Bank Quarters'[failure_365])
+
+Report Failure Rate = DIVIDE([Reports Before Failure], [Eligible Reports])
+
+Latest Report Quarter = MAX('Bank Quarters'[report_date])

@@ -1,0 +1,23 @@
+{
+  "cutoff": "2026-09-25",
+  "latest_eligible_quarter": "2025-06-30",
+  "audit": {
+    "source_rows": 377390,
+    "duplicate_keys": 0,
+    "missing_equity": 1086,
+    "nonpositive_equity": 308,
+    "incomplete_calendar": 8863,
+    "preliminary_positive": 1121,
+    "source_banks": 8134,
+    "cohort_rows": 367475,
+    "cohort_positive": 1109,
+    "cohort_banks": 8115,
+    "uncertain_exit_proxy_rows": 13165
+  },
+  "train_2010_2017": 218386,
+  "holdout_2019_2025": 126856,
+  "holdout_positive_reports": 62,
+  "annual_2019_2024_positive_reports": 58,
+  "annual_2019_2024_reports": 117860,
+  "reconciled": true
+}
